@@ -1,2 +1,3 @@
-console.log("SABBI")
-console.log("MINAR")
+let age =55
+
+if (logic) {iplimentation}
